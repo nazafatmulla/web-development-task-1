@@ -24,4 +24,4 @@ A simple responsive landing page built using HTML, CSS, and JavaScript. The navi
 
 🔄 Scroll Effect
 
-⭐ Thanks for visiting my projec.
+⭐ Thanks for visiting my project.
